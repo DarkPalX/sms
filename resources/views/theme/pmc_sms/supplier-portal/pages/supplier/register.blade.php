@@ -230,7 +230,7 @@
                                     </div>
                                 </div>
                                 <br>
-                                <div class="form-group row">
+                                {{-- <div class="form-group row">
                                     <div class="col-sm-4"></div>
                                     <div class="col-sm-8">                                        
                                         <div class="g-recaptcha" data-sitekey="{{ \Setting::info()->google_recaptcha_sitekey }}"></div>
@@ -241,7 +241,7 @@
                                             @endforeach
                                         @endif
                                     </div>
-                                </div>
+                                </div> --}}
 
                                 {{-- HONEY POT --}}
                                 <input type="text" name="website_bot" style="display:none">
