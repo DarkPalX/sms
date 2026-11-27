@@ -260,7 +260,18 @@ endif; ?> reg_input" rows="5" name="product_list"><?php echo e(old('product_list
                                     </div>
                                 </div>
                                 <br>
-                                
+                                <div class="form-group row">
+                                    <div class="col-sm-4"></div>
+                                    <div class="col-sm-8">                                        
+                                        <div class="g-recaptcha" data-sitekey="<?php echo e(\Setting::info()->google_recaptcha_sitekey); ?>"></div>
+                                        <label class="control-label text-danger" for="g-recaptcha-response" id="catpchaError" style="display:none;"><i class="fa fa-times-circle-o"></i>The Captcha field is required.</label></br>
+                                        <?php if($errors->has('g-recaptcha-response')): ?>
+                                            <?php $__currentLoopData = $errors->get('g-recaptcha-response'); $__env->addLoop($__currentLoopData); foreach($__currentLoopData as $message): $__env->incrementLoopIndices(); $loop = $__env->getLastLoop(); ?>
+                                                <label class="control-label text-danger" for="g-recaptcha-response"><i class="fa fa-times-circle-o"></i><?php echo e($message); ?></label></br>
+                                            <?php endforeach; $__env->popLoop(); $loop = $__env->getLastLoop(); ?>
+                                        <?php endif; ?>
+                                    </div>
+                                </div>
 
                                 
                                 <input type="text" name="website_bot" style="display:none">
