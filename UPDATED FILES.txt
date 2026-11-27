@@ -1,0 +1,31 @@
+UPDATED FILES
+
+app\Http\Controllers\Controller.php
+app\Http\Controllers\SupplierPortal\Supplier\SupplierProfileController.php
+app\Http\Controllers\SupplierPortal\Approver\ReportsController.php
+app\Http\Controllers\SupplierPortal\Approver\ApproverController.php
+
+resources\views\theme\pmc_sms\supplier-portal\pages\approver\dashboard.blade.php
+resources\views\theme\pmc_sms\supplier-portal\pages\supplier\profile.blade.php
+
+resources\views\theme\pmc_sms\supplier-portal\pages\approver\reports\pending-supplier.blade.php
+resources\views\theme\pmc_sms\supplier-portal\pages\approver\reports\sis-for-submission.blade.php
+resources\views\theme\pmc_sms\supplier-portal\pages\approver\reports\for-approval.blade.php
+resources\views\theme\pmc_sms\supplier-portal\pages\approver\reports\active-suppliers.blade.php
+resources\views\theme\pmc_sms\supplier-portal\pages\evaluator\reports\expired-files-report.blade.php
+
+resources\views\theme\pmc_sms\supplier-portal\pages\approver\applicants-pending.blade.php
+resources\views\theme\pmc_sms\supplier-portal\pages\approver\applicants-approved.blade.php
+resources\views\theme\pmc_sms\supplier-portal\pages\approver\applicants-rejected.blade.php
+resources\views\theme\pmc_sms\supplier-portal\pages\approver\onetime-suppliers.blade.php
+
+routes\sms\supplierportal.php
+
+
+
+TASKS
+- Buttons for migrated suppliers are misaligned
+- Supplier should not be able to see history logs, Show only Hold msgs
+- Add purchasing access to update email address
+- Pending-Application page - show label to identify migrated suppliers, Hide accredited and declined suppliers.
+- All reports: add option to search and export to excel
